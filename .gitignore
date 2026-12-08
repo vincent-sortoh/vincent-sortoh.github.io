@@ -1,0 +1,12 @@
+# Source material, drafts and older versions of the site: never published
+docs/
+
+# Original Akwaaba source code: may contain credentials and subscriber lists.
+# Never commit it, wherever it sits.
+more/
+
+# Source demo videos (the site uses the copies in media/)
+final/
+
+# Private working notes for Claude Code
+CLAUDE.md
