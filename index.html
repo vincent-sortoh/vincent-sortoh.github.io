@@ -43,7 +43,7 @@ section{padding:80px 0;border-top:1px solid #ffffff12}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{font-size:17px;color:var(--soft);line-height:1.85}.about-copy strong{color:#fff}
 .principles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.principle{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:7px}.principle b{display:block;font:600 15px Manrope;margin:9px 0 4px}.principle p{margin:0;color:var(--muted);font-size:14px}.icon{color:var(--accent);font-size:18px}
 
-.industries{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.industries{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .industry{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:22px;display:flex;flex-direction:column;gap:10px}
 .industry .num{font:700 30px/1.1 Manrope;color:var(--accent);letter-spacing:-1px}
 .industry h3{font:650 16px Manrope;margin:0}
@@ -147,10 +147,10 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 .case-stack{margin-top:18px}.case-stack .tags{margin-top:10px}
 .case-foot{font:11px "DM Mono";color:#7f8d99;margin-top:18px;line-height:1.7}.case-foot a{color:var(--accent);text-decoration:none}.case-foot a:hover{text-decoration:underline}
 
-@media(max-width:900px){.industries{grid-template-columns:1fr 1fr}.expertise{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.industries{grid-template-columns:1fr 1fr}.industry:last-child{grid-column:span 2}.expertise{grid-template-columns:1fr 1fr}}
 @media(max-width:800px){.showcase-track{--tw:min(62vw,360px)}.hero{grid-template-columns:1fr;padding:64px 0}.hero-card{max-width:480px}.about-grid{grid-template-columns:1fr;gap:28px}.navlinks{display:none}.section-head{display:block}.section-head p{margin-top:14px}.contact{align-items:flex-start;flex-direction:column}.credentials-grid,.books-grid{grid-template-columns:1fr}.notes{grid-template-columns:1fr}}
 @media(max-width:650px){.lane-row{grid-auto-flow:row;grid-template-columns:1fr 1fr}.case-columns{grid-template-columns:1fr}.case-overlay{padding:10px}.case-modal{max-height:95vh}}
-@media(max-width:560px){.showcase-track{--tw:78vw}.sc-side{display:none}.wrap{width:min(100% - 32px,var(--max))}h1{letter-spacing:-1.5px}.project-grid,.industries,.principles{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:6px}.contact{padding:30px 24px}footer{flex-direction:column}}
+@media(max-width:560px){.showcase-track{--tw:78vw}.sc-side{display:none}.wrap{width:min(100% - 32px,var(--max))}h1{letter-spacing:-1.5px}.project-grid,.industries,.principles{grid-template-columns:1fr}.industry:last-child{grid-column:auto}.timeline{grid-template-columns:1fr;gap:6px}.contact{padding:30px 24px}footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.thumb{transition:none}.showcase-track{scroll-behavior:auto}html{scroll-behavior:auto}.project{transition:none}.project:hover{transform:none}}
 
 /* ---- Theme switch ---- */
@@ -275,10 +275,11 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 </section>
 
 <section id="industries">
- <div class="section-head"><div><div class="eyebrow">02 · INDUSTRIES</div><h2>Four industries,<br>one way of working.</h2></div><p>From telecom value-added services in Ghana to industrial AI SaaS in Germany.</p></div>
+ <div class="section-head"><div><div class="eyebrow">02 · INDUSTRIES</div><h2>Five industries.</h2></div><p>From telecom value-added services in Ghana to industrial AI SaaS in Germany.</p></div>
  <div class="industries">
   <article class="industry"><div class="num">10M+</div><h3>Telecom</h3><p>Value-added services, tariffs, activation, mobile money (Vodafone Cash) and recommenders for national mobile networks. 4 products launched, 99% defect-free.</p><div class="where">Globacom · Vodafone Ghana</div></article>
   <article class="industry"><div class="num">3 wk → 2 d</div><h3>Fintech &amp; banking</h3><p>Payment platforms, B2B and QR code payments, bill collections, API gateways, USSD and mobile banking, double-entry accounting and reconciliation.</p><div class="where">ADB · Gh4hub · Payments</div></article>
+  <article class="industry"><div class="num">10 regions</div><h3>E-commerce</h3><p>B2B e-commerce for a pharmaceutical manufacturer: product catalogue, prices by region, cart and orders, open to merchants in all 10 regions of Ghana.</p><div class="where">Brivinmobile · Ayrton</div></article>
   <article class="industry"><div class="num">30</div><h3>Industrial AI &amp; IoT</h3><p>A sensor and computer-vision prototype grown into a multi-tenant SaaS for waste-to-energy plants, its foundation still in production.</p><div class="where">WasteAnt · Bremen</div></article>
   <article class="industry"><div class="num">4 networks</div><h3>Entertainment &amp; events</h3><p>Mobile ticketing over USSD, SMS and mobile money, piloted at Silverbird Cinema Accra.</p><div class="where">Akwaaba Commerce</div></article>
  </div>
@@ -538,9 +539,9 @@ const projects = [
   lead:'I delivered this platform end to end through my web consultancy, Brivinmobile Ltd. Staff manage the catalogue, stock and prices; merchants browse, build a cart and order products wholesale, with their regional discount applied automatically.',
   challenge:'The company sells its products wholesale to merchants in different regions, and discounts depend on where each merchant is located. It needed one online ordering channel that applies the right price every time.',
   role:'Founder of the consultancy: requirements, design, the full build and delivery.',
-  architecture:['Product catalogue with inventory and prices, managed by company staff','Pricing and discount module that applies discounts by the merchant\'s region','Cart management and wholesale ordering for merchants','Server-rendered Django front end with Bootstrap and JavaScript','PostgreSQL for the catalogue, pricing, carts and orders'],
-  impact:'Delivered to Ayrton Drug Manufacturing, a Ghanaian pharmaceutical manufacturer, for its sales and distribution, before the company became part of Dannex Ayrton Starwin PLC.',
-  stack:['Python','Django','PostgreSQL','Bootstrap','JavaScript'],
+  architecture:['Product catalogue with inventory and prices, managed by company staff','Pricing and discount module that applies discounts by the merchant\'s region','Cart management and wholesale ordering for merchants','Server-rendered Django front end with Bootstrap and JavaScript','PostgreSQL for the catalogue, pricing, carts and orders','Hosted online on Hetzner, open to merchants in all 10 regions of Ghana'],
+  impact:'Delivered to Ayrton Drug Manufacturing, a Ghanaian pharmaceutical manufacturer, for its sales and distribution across all 10 regions of Ghana, before the company became part of Dannex Ayrton Starwin PLC.',
+  stack:['Python','Django','PostgreSQL','Bootstrap','JavaScript','Hetzner'],
   foot:'Delivered through my web consultancy, Brivinmobile Ltd (founded 2013). Project: June 2015 – September 2016.'},
 
  {id:'ghchat', year:'2013', cat:'telecom', kicker:'TELECOM · VOICE SERVICES', status:'DELIVERED', hl:'Make friends by voice, never sharing your number',
