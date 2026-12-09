@@ -142,6 +142,20 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 .case-media{margin-top:22px}.case-media[hidden]{display:none}.case-media .filters{margin:10px 0 12px}
 .case-media video{display:block;width:100%;max-height:62vh;background:#000;border:1px solid #2b3743;border-radius:8px}
 .case-media .case-foot{margin-top:10px}.demo-btn{background:transparent;cursor:pointer;font-family:inherit}.demo-btn:hover{border-color:var(--accent);color:var(--accent)}.demo-info{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:14px;flex-wrap:wrap}.demo-info .case-lead{margin:0}.demo-info .case-foot{margin-top:4px}.demo-info .btn{border:0;cursor:pointer;font-family:inherit}
+.area-link{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.area-link:hover{text-decoration-thickness:2px}.area-link .tri{font-size:.62em;vertical-align:2px}
+.area-modal{width:min(1000px,100%)}.area-sub{color:var(--muted);margin:8px 0 0;font-size:15px;max-width:640px}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.area-card{background:var(--panel2);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.area-vis{position:relative;aspect-ratio:16/9;background:#05080b;overflow:hidden;border-bottom:1px solid var(--line)}.area-vis img{width:100%;height:100%;object-fit:cover;display:block}
+.area-tile{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:20px;background:linear-gradient(145deg,#1a2531,#0f141a)}.area-tile b{font:700 20px/1.3 Manrope;color:var(--text)}
+.area-play{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;border:0;background:var(--accent);color:#0b0e12;font-size:20px;padding-left:4px;cursor:pointer;box-shadow:0 6px 24px #0009;transition:transform .2s}.area-play:hover{transform:scale(1.08)}.area-play:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.area-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}.area-body h3{margin:0;font:700 19px Manrope}.area-body p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.area-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px}
+.area-btn{background:none;border:1px solid var(--line);color:var(--text);border-radius:5px;padding:8px 12px;font:600 13px "DM Sans";cursor:pointer;text-decoration:none}.area-btn:hover{border-color:var(--accent);color:var(--accent)}.area-btn.main{background:var(--accent);border-color:var(--accent);color:#0b0e12}.area-btn.main:hover{color:#0b0e12;filter:brightness(1.1)}
+.area-roles-head{margin-top:28px}.area-roles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.area-role{border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column}.area-role strong{font:700 24px Manrope;color:var(--accent)}.area-role b{font:600 15px Manrope;margin-top:6px}.area-role small{color:var(--muted);font-size:12px}.area-role p{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.5}.area-role a{margin-top:auto;padding-top:10px;color:var(--accent);font-size:13px;text-decoration:none}.area-role a:hover{text-decoration:underline}
+.area-back{background:none;border:0;color:var(--accent);font:600 14px "DM Sans";cursor:pointer;padding:0;margin-bottom:12px}.area-back:hover{text-decoration:underline}
+@media(max-width:700px){.area-grid,.area-roles{grid-template-columns:1fr}}
 .has-video{color:var(--blue);font:11px "DM Mono";letter-spacing:.8px}
 .code-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;color:var(--blue);font:12px "DM Mono";letter-spacing:.4px;text-decoration:none;align-self:flex-start}.code-link:hover{color:#fff;text-decoration:underline}
 .thumb-body .thumb-code{position:relative;z-index:2;font:10px "DM Mono";letter-spacing:.6px;color:#0b0e12;background:var(--accent);border-radius:999px;padding:4px 8px;text-decoration:none}.thumb-body .thumb-code:hover{background:#fff}.thumb-body .thumb-code:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -194,6 +208,8 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 :root[data-theme="light"] .contact-actions a{background:#fff;color:var(--accent)}
 :root[data-theme="light"] .contact-actions a.ghost{background:transparent;color:#fff;border-color:#ffffff80}
 :root[data-theme="light"] footer,:root[data-theme="light"] .case-foot{color:#5b6875}
+:root[data-theme="light"] .area-tile{background:linear-gradient(145deg,#eef3fa,#e2e9f3)}
+:root[data-theme="light"] .area-play,:root[data-theme="light"] .area-btn.main,:root[data-theme="light"] .area-btn.main:hover{color:#fff}
 :root[data-theme="light"] .case-overlay{background:#0f172073}
 :root[data-theme="light"] .case-modal{background:#ffffff;border-color:#dde3ea;box-shadow:0 24px 90px #0f172033}
 :root[data-theme="light"] .case-close{background:#eef2f6;border-color:#c9d2dc;color:var(--text)}
@@ -237,8 +253,8 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
   <div class="eyebrow" style="margin-top:14px">SENIOR SOFTWARE ENGINEER &amp; ARCHITECT · ENTERPRISE ARCHITECTURE · AI ENGINEERING</div>
   <div class="mono" style="color:var(--blue);margin-top:8px">FULL-STACK (REACT/TYPESCRIPT + PYTHON) · SELF-HOSTED &amp; CLOUD LLMS</div>
   <h1>I design and ship<br>production software for<br><em>SaaS, fintech,</em><br><em>e-commerce, telecom</em><br>and <em>AI</em>.</h1>
-  <p class="intro">15+ years turning ideas into production systems across telecom, fintech, <span style="white-space:nowrap">e-commerce</span> and AI. I’ve co-founded a startup and run my own consultancy, launched services for millions of subscribers, built payment platforms and scaled industrial AI from prototype to multi-tenant SaaS.</p>
-  <p class="intro">Alongside my professional work, I independently build production-ready enterprise AI products, designed with self-hosting and clear operational boundaries in mind.</p>
+  <p class="intro">15+ years turning ideas into production systems across telecom, fintech, <span style="white-space:nowrap">e-commerce</span> and AI. I’ve co-founded a startup and run my own consultancy, launched services for millions of subscribers, built <a href="#work" class="area-link" data-area="fintech">payment platforms</a> and scaled industrial AI from prototype to multi-tenant SaaS.</p>
+  <p class="intro">Alongside my professional work, I independently build production-ready <a href="#work" class="area-link" data-area="ai">enterprise AI products<span class="tri" aria-hidden="true"> ▶</span></a>, designed with self-hosting and clear operational boundaries in mind.</p>
   <p class="intro">React, TypeScript, Python and Java. Hands-on end to end.</p>
   <div class="hero-actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><button class="btn secondary demo-btn" type="button" id="demoOpen"><span aria-hidden="true">▶</span> Watch the demos</button><a class="btn secondary" href="cv/Vincent_Sortoh_CV.pdf" download>Download CV ↓</a><a class="btn secondary" href="https://www.linkedin.com/in/vincentsortoh" target="_blank" rel="noopener">LinkedIn ↗</a></div>
  </div>
@@ -409,10 +425,21 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
  <article class="case-modal">
   <div class="case-head"><div><div class="mono" id="demoKicker"></div><h2 id="demoTitle"></h2></div><button class="case-close" id="demoClose" aria-label="Close demos">×</button></div>
   <div class="case-media">
-   <div class="mono">PRODUCT DEMOS · 90 SECONDS EACH</div>
+   <div class="mono">PRODUCT DEMOS</div>
    <div class="filters" id="demoTabs" role="group" aria-label="Choose a demo"></div>
    <video id="demoVideo" controls playsinline preload="metadata"></video>
    <div class="demo-info"><div><p class="case-lead" id="demoHl"></p><p class="case-foot" id="demoNote"></p></div><button class="btn primary" type="button" id="demoCase">Read the case study →</button></div>
+  </div>
+ </article>
+</div>
+<div class="case-overlay" id="areaOverlay" role="dialog" aria-modal="true" aria-labelledby="areaTitle">
+ <article class="case-modal area-modal">
+  <div class="case-head"><div><div class="mono" id="areaKicker"></div><h2 id="areaTitle"></h2><p class="area-sub" id="areaSub"></p></div><button class="case-close" id="areaClose" aria-label="Close">×</button></div>
+  <div id="areaList"><div class="area-grid" id="areaGrid"></div><div id="areaRolesBox"><div class="mono area-roles-head">FROM MY ROLES IN BANKING</div><div class="area-roles" id="areaRoles"></div></div></div>
+  <div class="case-media" id="areaPlayer" hidden>
+   <button class="area-back" type="button" id="areaBack"></button>
+   <video id="areaVideo" controls playsinline preload="metadata"></video>
+   <div class="demo-info"><div><p class="case-lead" id="areaHl"></p><p class="case-foot" id="areaNote"></p></div><button class="btn primary" type="button" id="areaCase">Read the case study →</button></div>
   </div>
  </article>
 </div>
@@ -512,6 +539,10 @@ const projects = [
   role:'Product owner, architect and developer across the server, the staff console and the mobile app, including the security design and release process.',
   architecture:['ECDSA P-256 keys held in the phone\'s secure hardware','Signature over the exact content shown on screen','Debit permits for pre-authorised debits','Push via FCM and APNs; certificate pinning and screenshot blocking','React and TypeScript staff console (Vite, TanStack Query): approvals, debits, clients, devices, audit and analytics'],
   impact:'Built and tested end to end on device: activation, approvals, debit permits, push, fingerprint rules, screenshot blocking and certificate pinning.',
+  media:[
+   {label:'3-MINUTE WALKTHROUGH', src:'media/p2a/p2a-walkthrough.mp4', note:'Push to Approve on a real Android phone, 3 min 38 s. No sound. Demo Bank is fictional.'}
+  ],
+  poster:'media/posters/p2a.jpg',
   stack:['Python','FastAPI','Django','PostgreSQL','Redis','Celery','React','TypeScript','Flutter']},
 
  {id:'t360', year:'2015 – 2019', hl:'Cinema and concert tickets from any phone, no app needed', fs:[['Front end','Django templates · Bootstrap · JavaScript'],['Back end','Python · Django · Celery · RabbitMQ'],['Data & infra','PostgreSQL · Redis · Kannel SMPP · AWS']], cat:'events', kicker:'EVENTS · MOBILE TICKETING', status:'USED AT LIVE EVENTS',
@@ -594,6 +625,7 @@ const projects = [
   role:'Product design, domain modelling, architecture and full-stack development, including the AI evaluation and the legal import pipelines.',
   architecture:['Regulation-neutral model of obligations, controls, evidence, risks and remediation','Legal import pipeline with OCR','Retrieval chosen by testing approaches on practice questions','Self-hosted models through Ollama; tenant isolation with PostgreSQL row-level security','Modular monolith, documented at C4 levels 1–3','React and TypeScript compliance workspace (Vite, TanStack Router and Query, React Hook Form with Zod, Tailwind and shadcn/ui)'],
   impact:'Working end to end and ready for use: the core compliance loop and the GDPR and Ghanaian banking-regulation libraries are built and tested. Telecoms regulation is next.',
+  poster:'media/posters/yansapo.jpg',
   media:[
    {label:'90-SECOND DEMO', src:'media/yansapo/yansapo-eu-90s.mp4', note:'EU / GDPR demo, 90 seconds. No sound.'},
    {label:'FULL WALKTHROUGH', src:'media/yansapo/yansapo-eu-full.mp4', note:'Full EU / GDPR walkthrough. No sound.'}
@@ -615,6 +647,7 @@ const projects = [
   role:'Architecture, conversation design, evaluation design and full-stack development.',
   architecture:['Layered understanding of each message: dialogue act, then intent','Business-agnostic core with "packs" per business area (banking, HR)','Every tool exposed over MCP and checked by a policy guard','Conversation state handled as context, not left to the model','Import contracts enforced in CI; every conversation turn traced in Arize Phoenix over OpenTelemetry','React and TypeScript chat app for staff (Vite, TanStack Query, React Router), where people confirm every action'],
   impact:'Working end to end with banking and HR packs on mock systems, measured on held-out questions, with each fix checked against the measurements.',
+  poster:'media/posters/jutant.jpg',
   media:[
    {label:'90-SECOND DEMO', src:'media/jutant/jutant-90s.mp4', note:'Jutant demo, 90 seconds. No sound.'},
    {label:'FULL WALKTHROUGH', src:'media/jutant/jutant-full.mp4', note:'Full Jutant walkthrough. No sound.'}
@@ -640,6 +673,7 @@ const projects = [
   role:'Product design, domain modelling, architecture and full-stack development, including the code checker, the evaluation design and the agent benchmark.',
   architecture:['Governed model of concepts, agreed and ruled-out names, lifecycles, bounded contexts and decisions','Served to agents over MCP','Code checker that runs in the editor and in CI','Modular monolith with import-linter boundaries','Agent benchmark measuring the effect on coding tasks','Every job and model call traced in Arize Phoenix','React and TypeScript web app where people review and approve the domain model'],
   impact:'Measured on 12 coding tasks with Claude Code, each with a trap: without Domain Intelligence, 9 of 11 valid runs broke a team agreement; with it, 0 of 12 did, and on four tasks the agent asked first instead of writing code. One run per task, so this shows the mechanism works, not yet how large the effect is. Working end to end on a demo project and in a pilot deployment; not yet used by a team outside my own work. Benchmark repeats and a larger-codebase test are in progress.',
+  poster:'media/posters/domain.jpg',
   media:[
    {label:'90-SECOND DEMO', src:'media/domain-intelligence/domain-intelligence-90s.mp4', note:'Domain Intelligence demo, 90 seconds. With sound.'},
    {label:'FULL WALKTHROUGH', src:'media/domain-intelligence/domain-intelligence-full.mp4', note:'Full Domain Intelligence walkthrough. With sound.'}
@@ -663,6 +697,7 @@ const projects = [
   role:'Product and learning design, architecture, LLM and speech engineering, evaluation design and full-stack development.',
   architecture:['React and TypeScript front end for voice and text conversation with the AI character, streamed over server-sent events','A separate grading model from the conversation model','Rules that filter corrections before the learner sees them','Authored scenarios rather than open chat','Speech-to-text and text-to-speech running locally','Framework-free core; tracing with OpenTelemetry'],
   impact:'Running end to end on one machine with six authored scenarios, tested with German. Open: no learner study yet, German not yet reviewed by a native speaker, not a production deployment.',
+  poster:'media/posters/zeedodo.jpg',
   media:[
    {label:'90-SECOND DEMO', src:'media/zeedodo/zeedodo-90s.mp4', note:'Zeedodo demo, 90 seconds. No sound.'},
    {label:'FULL WALKTHROUGH', src:'media/zeedodo/zeedodo-full.mp4', note:'Full Zeedodo walkthrough. No sound.'}
@@ -936,6 +971,61 @@ document.getElementById('demoClose').addEventListener('click',closeDemos);
 document.getElementById('demoCase').addEventListener('click',()=>{const id=demoCurrent.p.id,back=demoFocus;closeDemos();openCase(id,back);});
 demoOverlay.addEventListener('click',e=>{if(e.target===demoOverlay)closeDemos();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&demoOverlay.classList.contains('open'))closeDemos();});
+/* Area modals: AI products and fintech, opened from links in the hero intro. */
+const AREAS={
+ ai:{cat:'ai',kicker:'APPLIED AI · MY OWN PRODUCTS',title:'AI products I build',sub:'Built alongside my professional work: production-ready, designed self-hosted first. Each has a short demo.',back:'← All AI products'},
+ fintech:{cat:'fintech',kicker:'FINTECH · PAYMENTS AND BANKING',title:'Fintech I designed and built',sub:'A bank approval product with a demo, a payment platform shown through its architecture, and results from my roles in banking.',back:'← All fintech',
+  roles:[
+   {n:'20+ merchants',t:'Billing platform',o:'Agricultural Development Bank',d:'Full stack, integrating 20+ merchants through 60+ APIs; merchant onboarding cut from 3 weeks to 2 days.'},
+   {n:'−90%',t:'Unified API gateway',o:'Agricultural Development Bank',d:'50+ endpoints decoupling channel partners from vendor APIs; integration incidents cut by 90%.'},
+   {n:'100K',t:'USSD banking launch',o:'Gh4hub',d:'Python REST/SOAP APIs to core banking and payments behind a USSD banking launch for 100K customers.'}]}
+};
+const areaOverlay=document.getElementById('areaOverlay'),areaVideo=document.getElementById('areaVideo'),areaList=document.getElementById('areaList'),areaPlayer=document.getElementById('areaPlayer');
+let areaFocus=null,areaCurrent=null;
+const demoOf=p=>(p.media||[]).find(m=>!/-full\.mp4$/.test(m.src));
+const nameOf=p=>p.title.split(':')[0];
+function stopArea(){areaVideo.pause();areaVideo.removeAttribute('src');areaVideo.load();}
+function areaToCase(id){const back=areaFocus;closeArea();openCase(id,back);}
+function areaShowList(){stopArea();areaPlayer.hidden=true;areaList.hidden=false;}
+function areaPlay(p){
+ const m=demoOf(p);areaCurrent=p;areaList.hidden=true;areaPlayer.hidden=false;
+ document.getElementById('areaHl').textContent=nameOf(p)+': '+(p.hl||'');
+ document.getElementById('areaNote').textContent=m.note||'';
+ areaVideo.src=m.src;if(p.poster)areaVideo.poster=p.poster;areaVideo.setAttribute('aria-label',nameOf(p)+' demo');
+ areaVideo.play().catch(()=>{});document.getElementById('areaBack').focus();
+}
+function areaCard(p){
+ const m=demoOf(p),c=el('article','area-card'),vis=el('div','area-vis');
+ if(p.poster){const img=el('img');img.src=p.poster;img.alt='';img.loading='lazy';vis.append(img);}
+ else{vis.classList.add('area-tile');vis.append(el('span','mono','ARCHITECTURE'),el('b',null,(p.diagrams&&p.diagrams[0]&&p.diagrams[0].title)||p.hl||''));}
+ if(m){const b=el('button','area-play','▶');b.type='button';b.setAttribute('aria-label','Play the '+nameOf(p)+' demo');b.addEventListener('click',()=>areaPlay(p));vis.append(b);}
+ const body=el('div','area-body');body.append(el('div','mono',p.kicker),el('h3',null,nameOf(p)),el('p',null,p.hl||''));
+ const acts=el('div','area-acts');
+ if(m){const w=el('button','area-btn main','▶ Watch demo');w.type='button';w.addEventListener('click',()=>areaPlay(p));acts.append(w);}
+ const cs=el('button','area-btn',m?'Case study →':'See the architecture →');cs.type='button';cs.addEventListener('click',()=>areaToCase(p.id));acts.append(cs);
+ if(p.link){const g=el('a','area-btn','GitHub ↗');g.href=p.link.href;g.target='_blank';g.rel='noopener';acts.append(g);}
+ body.append(acts);c.append(vis,body);return c;
+}
+function openArea(key,trigger){
+ const a=AREAS[key];if(!a)return;areaFocus=trigger;
+ document.getElementById('areaKicker').textContent=a.kicker;
+ document.getElementById('areaTitle').textContent=a.title;
+ document.getElementById('areaSub').textContent=a.sub;
+ document.getElementById('areaBack').textContent=a.back;
+ const items=projects.filter(p=>p.cat===a.cat).sort((x,y)=>(demoOf(y)?1:0)-(demoOf(x)?1:0));
+ document.getElementById('areaGrid').replaceChildren(...items.map(areaCard));
+ const rb=document.getElementById('areaRolesBox');rb.hidden=!a.roles;
+ if(a.roles)document.getElementById('areaRoles').replaceChildren(...a.roles.map(r=>{const d=el('div','area-role');const l=el('a',null,'See the role →');l.href='#earlier';l.addEventListener('click',closeArea);d.append(el('strong',null,r.n),el('b',null,r.t),el('small',null,r.o),el('p',null,r.d),l);return d;}));
+ areaShowList();
+ areaOverlay.classList.add('open');document.body.style.overflow='hidden';document.getElementById('areaClose').focus();
+}
+function closeArea(){stopArea();areaOverlay.classList.remove('open');document.body.style.overflow='';if(areaFocus)areaFocus.focus();}
+document.querySelectorAll('[data-area]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openArea(a.dataset.area,a);}));
+document.getElementById('areaClose').addEventListener('click',closeArea);
+document.getElementById('areaBack').addEventListener('click',areaShowList);
+document.getElementById('areaCase').addEventListener('click',()=>areaToCase(areaCurrent.id));
+areaOverlay.addEventListener('click',e=>{if(e.target===areaOverlay)closeArea();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&areaOverlay.classList.contains('open'))closeArea();});
 </script>
 <script>(function(){var b=document.getElementById('themeToggle'),r=document.documentElement;function label(){var l=r.getAttribute('data-theme')==='light';b.setAttribute('aria-label',l?'Switch to dark theme':'Switch to light theme');}label();b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}label();});})();</script>
 </body>
