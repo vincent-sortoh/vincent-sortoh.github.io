@@ -156,6 +156,9 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 .area-role{border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column}.area-role strong{font:700 24px Manrope;color:var(--accent)}.area-role b{font:600 15px Manrope;margin-top:6px}.area-role small{color:var(--muted);font-size:12px}.area-role p{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.5}.area-role a{margin-top:auto;padding-top:10px;color:var(--accent);font-size:13px;text-decoration:none}.area-role a:hover{text-decoration:underline}
 .area-back{background:none;border:0;color:var(--accent);font:600 14px "DM Sans";cursor:pointer;padding:0;margin-bottom:12px}.area-back:hover{text-decoration:underline}
 @media(max-width:700px){.area-grid,.area-roles{grid-template-columns:1fr}}
+a.stat{color:inherit;text-decoration:none;display:block}a.stat small:after{content:" →";color:var(--accent);opacity:0;transition:opacity .2s}a.stat:hover small:after,a.stat:focus-visible small:after{opacity:1}a.stat:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.industry{position:relative}.industry-go{margin-top:auto;padding-top:6px;color:var(--accent);font:600 13px "DM Sans";text-decoration:none}.industry-go:after{content:"";position:absolute;inset:0;border-radius:9px}.industry:hover{border-color:var(--accent)}.industry:hover .industry-go{text-decoration:underline}
+.note{scroll-margin-top:90px}
 .has-video{color:var(--blue);font:11px "DM Mono";letter-spacing:.8px}
 .code-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;color:var(--blue);font:12px "DM Mono";letter-spacing:.4px;text-decoration:none;align-self:flex-start}.code-link:hover{color:#fff;text-decoration:underline}
 .thumb-body .thumb-code{position:relative;z-index:2;font:10px "DM Mono";letter-spacing:.6px;color:#0b0e12;background:var(--accent);border-radius:999px;padding:4px 8px;text-decoration:none}.thumb-body .thumb-code:hover{background:#fff}.thumb-body .thumb-code:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -253,7 +256,7 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
   <div class="eyebrow" style="margin-top:14px">SENIOR SOFTWARE ENGINEER &amp; ARCHITECT · ENTERPRISE ARCHITECTURE · AI ENGINEERING</div>
   <div class="mono" style="color:var(--blue);margin-top:8px">FULL-STACK (REACT/TYPESCRIPT + PYTHON) · SELF-HOSTED &amp; CLOUD LLMS</div>
   <h1>I design and ship<br>production software for<br><em>SaaS, fintech,</em><br><em>e-commerce, telecom</em><br>and <em>AI</em>.</h1>
-  <p class="intro">15+ years turning ideas into production systems across telecom, fintech, <span style="white-space:nowrap">e-commerce</span> and AI. I’ve co-founded a startup and run my own consultancy, launched services for millions of subscribers, built <a href="#work" class="area-link" data-area="fintech">payment platforms</a> and scaled industrial AI from prototype to multi-tenant SaaS.</p>
+  <p class="intro">15+ years turning ideas into production systems across telecom, fintech, <span style="white-space:nowrap">e-commerce</span> and AI. I’ve co-founded a startup and run my own consultancy, launched services for millions of subscribers, built <a href="#work" class="area-link" data-area="fintech">payment platforms</a> and <a href="#work" class="area-link" data-case="wasteant">scaled industrial AI from prototype to multi-tenant SaaS</a>.</p>
   <p class="intro">Alongside my professional work, I independently build production-ready <a href="#work" class="area-link" data-area="ai">enterprise AI products<span class="tri" aria-hidden="true"> ▶</span></a>, designed with self-hosting and clear operational boundaries in mind.</p>
   <p class="intro">React, TypeScript, Python and Java. Hands-on end to end.</p>
   <div class="hero-actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><button class="btn secondary demo-btn" type="button" id="demoOpen"><span aria-hidden="true">▶</span> Watch the demos</button><a class="btn secondary" href="cv/Vincent_Sortoh_CV.pdf" download>Download CV ↓</a><a class="btn secondary" href="https://www.linkedin.com/in/vincentsortoh" target="_blank" rel="noopener">LinkedIn ↗</a></div>
@@ -262,10 +265,10 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
   <div class="card-top"><span>BY THE NUMBERS</span><span>2010 → NOW</span></div>
   <div class="orb"><svg viewBox="0 0 160 160" fill="none" aria-hidden="true"><circle cx="80" cy="80" r="57" stroke="#8fc9ff" stroke-opacity=".25"/><circle cx="80" cy="80" r="39" stroke="#c4b5ff" stroke-opacity=".45"/><circle cx="80" cy="80" r="19" stroke="#8fc9ff"/><path d="M80 23V61M80 99V137M23 80H61M99 80H137M40 40L66 66M94 94L120 120M120 40L94 66M66 94L40 120" stroke="#8fc9ff" stroke-opacity=".65"/><circle cx="80" cy="23" r="4" fill="#8fc9ff"/><circle cx="137" cy="80" r="4" fill="#c4b5ff"/><circle cx="80" cy="137" r="4" fill="#8fc9ff"/><circle cx="23" cy="80" r="4" fill="#c4b5ff"/><circle cx="80" cy="80" r="6" fill="#8fc9ff"/></svg></div>
   <div class="statgrid">
-   <div class="stat"><strong>1 day</strong><small>Plant deployment, was 1&nbsp;week</small></div>
-   <div class="stat"><strong>90%</strong><small>Fewer payment integration incidents</small></div>
-   <div class="stat"><strong>10M+</strong><small>Telecom subscribers served</small></div>
-   <div class="stat"><strong>15+</strong><small>Clients on the multi-tenant SaaS architecture I led</small></div>
+   <a class="stat" href="#work" data-case="wasteant"><strong>1 day</strong><small>Plant deployment, was 1&nbsp;week</small></a>
+   <a class="stat" href="#note-adb"><strong>90%</strong><small>Fewer payment integration incidents</small></a>
+   <a class="stat" href="#note-globacom"><strong>10M+</strong><small>Telecom subscribers served</small></a>
+   <a class="stat" href="#work" data-case="wasteant"><strong>15+</strong><small>Clients on the multi-tenant SaaS architecture I led</small></a>
   </div>
  </aside>
 </header>
@@ -311,11 +314,11 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 <section id="industries">
  <div class="section-head"><div><div class="eyebrow">03 · INDUSTRIES</div><h2>Five industries.</h2></div><p>From telecom value-added services in Ghana to industrial AI SaaS in Germany.</p></div>
  <div class="industries">
-  <article class="industry"><div class="num">10M+</div><h3>Telecom</h3><p>Value-added services, tariffs, activation, mobile money (Vodafone Cash) and recommenders for national mobile networks. 4 products launched, 99% defect-free.</p><div class="where">Globacom · Vodafone Ghana</div></article>
-  <article class="industry"><div class="num">3 wk → 2 d</div><h3>Fintech &amp; banking</h3><p>Payment platforms, B2B and QR code payments, bill collections, API gateways, USSD and mobile banking, double-entry accounting and reconciliation.</p><div class="where">ADB · Gh4hub · Payments</div></article>
-  <article class="industry"><div class="num">10 regions</div><h3>E-commerce</h3><p>B2B e-commerce for a pharmaceutical manufacturer: product catalogue, prices by region, cart and orders, open to merchants in all 10 regions of Ghana.</p><div class="where">Brivinmobile · Ayrton</div></article>
-  <article class="industry"><div class="num">15+ clients</div><h3>Deep tech &amp; AI</h3><p>SaaS for waste-to-energy plants: AI waste-quality monitoring with computer vision and IoT sensors. I architected its multi-tenant platform for scale, tenant isolation and onboarding of 15+ clients.</p><div class="where">WasteAnt · Bremen</div></article>
-  <article class="industry"><div class="num">4 networks</div><h3>Entertainment &amp; events</h3><p>Mobile ticketing over USSD, SMS and mobile money, used at Ghana’s leading cinema and to sell tickets and admit guests at two major MTN events.</p><div class="where">Akwaaba Commerce</div></article>
+  <article class="industry"><div class="num">10M+</div><h3>Telecom</h3><p>Value-added services, tariffs, activation, mobile money (Vodafone Cash) and recommenders for national mobile networks. 4 products launched, 99% defect-free.</p><div class="where">Globacom · Vodafone Ghana</div><a class="industry-go" href="#earlier">See the roles →</a></article>
+  <article class="industry"><div class="num">3 wk → 2 d</div><h3>Fintech &amp; banking</h3><p>Payment platforms, B2B and QR code payments, bill collections, API gateways, USSD and mobile banking, double-entry accounting and reconciliation.</p><div class="where">ADB · Gh4hub · Payments</div><a class="industry-go" href="#work" data-go="fintech">See the work →</a></article>
+  <article class="industry"><div class="num">10 regions</div><h3>E-commerce</h3><p>B2B e-commerce for a pharmaceutical manufacturer: product catalogue, prices by region, cart and orders, open to merchants in all 10 regions of Ghana.</p><div class="where">Brivinmobile · Ayrton</div><a class="industry-go" href="#work" data-go="commerce">See the work →</a></article>
+  <article class="industry"><div class="num">15+ clients</div><h3>Deep tech &amp; AI</h3><p>SaaS for waste-to-energy plants: AI waste-quality monitoring with computer vision and IoT sensors. I architected its multi-tenant platform for scale, tenant isolation and onboarding of 15+ clients.</p><div class="where">WasteAnt · Bremen</div><a class="industry-go" href="#work" data-go="industrial">See the work →</a></article>
+  <article class="industry"><div class="num">4 networks</div><h3>Entertainment &amp; events</h3><p>Mobile ticketing over USSD, SMS and mobile money, used at Ghana’s leading cinema and to sell tickets and admit guests at two major MTN events.</p><div class="where">Akwaaba Commerce</div><a class="industry-go" href="#work" data-go="events">See the work →</a></article>
  </div>
 </section>
 
@@ -337,7 +340,7 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
 <section id="earlier">
  <div class="section-head"><div><div class="eyebrow">05 · EARLIER WORK</div><h2>Telecom and fintech<br>foundations.</h2></div><p>A decade of production systems in Ghana's telecom and banking sectors, where most customers pay by mobile money and use USSD.</p></div>
  <div class="notes">
-  <article class="note"><div class="mono">FINTECH · 2019–2021</div><h3>Agricultural Development Bank</h3><p class="role">Application Development Engineer · Accra</p>
+  <article class="note" id="note-adb"><div class="mono">FINTECH · 2019–2021</div><h3>Agricultural Development Bank</h3><p class="role">Application Development Engineer · Accra</p>
    <p class="note-scope">End-to-end payment solution design for customer-facing products and B2B payments. Shaped product development for mobile payments, QR code payments, bill collections, internal reconciliation apps and payment middleware.</p><ul>
    <li>Cash collection and payment solutions, designed with corporate banking, that helped win <strong>3 major business accounts</strong> with a combined monthly float of <strong>US$600,000</strong></li>
    <li><strong>4 internal and customer-facing web apps</strong> (Django, Redis, RabbitMQ, PostgreSQL) that saved <strong>US$150,000</strong> in third-party software and support fees</li>
@@ -360,7 +363,7 @@ footer{padding:30px 0;color:#7f8d99;font-size:13px;display:flex;justify-content:
    <li>Android mobile banking app as sole engineer: <strong>8 core features</strong> with a secure backend</li>
    <li>Python REST/SOAP APIs to core banking and payments, behind a USSD banking launch for <strong>100K customers</strong></li>
    <li>Set up monitoring of databases, app servers, application logs and links to external systems (Shinken, NRPE, custom check scripts I wrote), so <strong>major incidents were spotted in time</strong></li></ul></article>
-  <article class="note"><div class="mono">TELECOM · 2011–2014</div><h3>Globacom Ghana</h3><p class="role">Value Added Services Engineer · Accra</p>
+  <article class="note" id="note-globacom"><div class="mono">TELECOM · 2011–2014</div><h3>Globacom Ghana</h3><p class="role">Value Added Services Engineer · Accra</p>
    <p class="note-scope">Turned marketing and business requirements into product designs, then owned the technical build and user acceptance testing.</p><ul>
    <li>Delivered a <strong>multi-party audio conferencing</strong> service on the voice network: led the SIP and billing integration, made sure the operations team built it to specification, and supported the project manager through launch</li>
    <li><strong>4 products</strong> launched on network nodes for a <strong>10M+</strong> subscriber base</li>
@@ -1020,6 +1023,8 @@ function openArea(key,trigger){
  areaOverlay.classList.add('open');document.body.style.overflow='hidden';document.getElementById('areaClose').focus();
 }
 function closeArea(){stopArea();areaOverlay.classList.remove('open');document.body.style.overflow='';if(areaFocus)areaFocus.focus();}
+document.querySelectorAll('[data-case]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openCase(a.dataset.case,a);}));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{const b=document.querySelector('#work .filter[data-filter="'+a.dataset.go+'"]');if(!b)return;e.preventDefault();b.click();document.getElementById('work').scrollIntoView({behavior:'smooth'});}));
 document.querySelectorAll('[data-area]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openArea(a.dataset.area,a);}));
 document.getElementById('areaClose').addEventListener('click',closeArea);
 document.getElementById('areaBack').addEventListener('click',areaShowList);
